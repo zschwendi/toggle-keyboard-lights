@@ -44,6 +44,7 @@ If no compatible keyboard is detected—or macOS refuses a brightness read or wr
 ```text
 .
 ├── .gitattributes
+├── LICENSE
 ├── README.md
 ├── shortcut/
 │   └── Toggle Keyboard Lights.shortcut
@@ -64,3 +65,7 @@ The repository artifact was downloaded from the public iCloud share and inspecte
 ```text
 c64aa301710dcd58b87193f6394adb5a66208bbab1e365b1471ecc4a637d584e
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Zach Schwendiman
