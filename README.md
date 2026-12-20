@@ -68,4 +68,4 @@ c64aa301710dcd58b87193f6394adb5a66208bbab1e365b1471ecc4a637d584e
 
 ## License
 
-[MIT](LICENSE) © 2026 Zach Schwendiman
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 Zach Schwendiman
